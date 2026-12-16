@@ -6,6 +6,7 @@
   "runtime": "js",
   "api": 3,
   "adult": false,
+  "category": "live",
   "hosts": [
     "raw.githubusercontent.com",
     "cdn.jsdelivr.net",
